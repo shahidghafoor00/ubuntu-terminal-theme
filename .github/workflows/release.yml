@@ -1,0 +1,46 @@
+name: Release on Merge to Main
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="v$(date -u +%Y%m%d%H%M%S)-$(git rev-parse --short HEAD)"
+
+          NOTES=$(cat <<'EOF'
+          Automated release generated from a merge to main.
+
+          ## Install
+
+          1. Download `Ubuntu.terminal` from the assets below.
+          2. Double-click it to install in Terminal.
+          3. In Terminal → Settings → Profiles, select **Ubuntu** and click **Default**.
+
+          ## Links
+
+          - Live preview: https://shahidghafoor00.github.io/ubuntu-terminal-theme/
+          - Source: https://github.com/shahidghafoor00/ubuntu-terminal-theme
+          EOF
+          )
+
+          gh release create "$TAG" Ubuntu.terminal \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Ubuntu Terminal Theme $TAG" \
+            --notes "$NOTES"
+
+          echo "Created release $TAG"
