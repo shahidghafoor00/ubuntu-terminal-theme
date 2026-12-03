@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Ubuntu Terminal Theme preview">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="720" height="360" fill="#241324" rx="14"/>
+  <rect x="16" y="16" width="688" height="328" rx="10" fill="#300A24"/>
+  <circle cx="44" cy="44" r="7" fill="#FF5F56"/>
+  <circle cx="68" cy="44" r="7" fill="#FFBD2E"/>
+  <circle cx="92" cy="44" r="7" fill="#27C93F"/>
+  <text x="360" y="50" text-anchor="middle" fill="#D3D7CF" font-size="15" class="mono">shahid</text>
+  <text x="40" y="96" fill="#8AE234" font-size="17" class="mono">shahid:~$</text>
+  <text x="235" y="96" fill="#FFFFFF" font-size="17" class="mono">echo "Hello, Ubuntu"</text>
+  <text x="40" y="130" fill="#FFFFFF" font-size="17" class="mono">Hello, Ubuntu</text>
+  <text x="40" y="170" fill="#8AE234" font-size="17" class="mono">shahid:~$</text>
+  <text x="235" y="170" fill="#FFFFFF" font-size="17" class="mono">ls -la</text>
+  <text x="40" y="204" fill="#729FCF" font-size="17" class="mono">drwxr-xr-x</text>
+  <text x="185" y="204" fill="#FFFFFF" font-size="17" class="mono">shahid</text>
+  <text x="280" y="204" fill="#34E2E2" font-size="17" class="mono">Projects</text>
+  <text x="40" y="238" fill="#729FCF" font-size="17" class="mono">drwxr-xr-x</text>
+  <text x="185" y="238" fill="#FFFFFF" font-size="17" class="mono">shahid</text>
+  <text x="280" y="238" fill="#34E2E2" font-size="17" class="mono">Downloads</text>
+  <text x="40" y="272" fill="#FCE94F" font-size="17" class="mono">warning:</text>
+  <text x="140" y="272" fill="#D3D7CF" font-size="17" class="mono">looks like everything is fine</text>
+  <text x="40" y="312" fill="#8AE234" font-size="17" class="mono">shahid:~$</text>
+  <rect x="235" y="298" width="12" height="18" fill="#FFFFFF"/>
+</svg>
